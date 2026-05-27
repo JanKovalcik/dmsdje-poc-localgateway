@@ -1,0 +1,4 @@
+### Advanced revisions search
+POST http://localhost:9090/be4fe/v2/documents/revisions/search/advanced
+X-Correlation-Id: {{$uuid}}
+Authorization: Bearer xxx
